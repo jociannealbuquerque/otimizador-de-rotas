@@ -26,6 +26,10 @@ Quem faz entregas em vários endereços no mesmo dia costuma perder tempo e comb
 
 Projeto em desenvolvimento. Este repositório reúne a documentação inicial do produto; o código-fonte ainda não foi publicado.
 
+## Créditos
+
+Desenvolvido por JB Developer (Jocianne Albuquerque Santos), Teresina, PI.
+
 ---
 
 > *"O coração do homem planeja o seu caminho, mas o Senhor lhe dirige os passos."*
