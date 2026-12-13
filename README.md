@@ -25,3 +25,10 @@ Quem faz entregas em vários endereços no mesmo dia costuma perder tempo e comb
 ## Status
 
 Projeto em desenvolvimento. Este repositório reúne a documentação inicial do produto; o código-fonte ainda não foi publicado.
+
+---
+
+> *"O coração do homem planeja o seu caminho, mas o Senhor lhe dirige os passos."*
+> — Provérbios 16:9
+
+
